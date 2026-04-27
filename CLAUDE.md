@@ -13,12 +13,12 @@ Always read `vault/identity/current_focus.md` before any non-trivial synthesis.
 ```
 Murshid/                          ← root (VS Code + git)
 ├── CLAUDE.md                     ← you are reading this
-├── inbox/                        ← universal entry point for ALL sources
 ├── scripts/
 │   ├── ocr/                      ← future: image → text
 │   ├── bots/                     ← future: Telegram
 │   └── integrations/             ← future: GitHub / LinkedIn API
 └── vault/                        ← Obsidian opens THIS folder only
+    ├── inbox/                    ← universal entry point for ALL sources
     ├── raw/                      ← immutable originals (READ ONLY)
     │   ├── articles/
     │   ├── ocr/
