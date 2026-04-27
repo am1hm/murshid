@@ -1,0 +1,50 @@
+# Atom Schema — Single source of truth for atom frontmatter
+# All scripts and Claude must produce atoms matching this schema.
+
+required_fields:
+  id:
+    type: string
+    format: "atom_YYYYMMDD_HHMMSS"
+    description: "Unique identifier. Used for transclusion ![[id]] in wiki pages."
+
+  title:
+    type: string
+    description: "Concise, descriptive title of the atom."
+
+  date:
+    type: date
+    format: "YYYY-MM-DD"
+    description: "Date the atom was created or the source was authored."
+
+  type:
+    type: enum
+    values: [fact, idea, summary, decision, assumption]
+    description: |
+      fact: Verifiable, sourced information.
+      idea: New thought, connection, or deduction.
+      summary: Compressed overview of a larger entity.
+      decision: A project/workflow choice with rationale.
+      assumption: Unverified hypothesis — flag for validation.
+
+  domain:
+    type: string
+    description: "Broad category for filtering before vector search. E.g. ai, dev, health, productivity."
+
+  source:
+    type: string
+    format: "[[raw/subcategory/filename.md]]"
+    description: "Obsidian wiki link to the original raw source."
+
+optional_fields:
+  tags:
+    type: list[string]
+    description: "Fine-grained labels. Use: ocr_source, unverified, debug, fix, github."
+
+  confidence:
+    type: enum
+    values: [high, medium, low]
+    description: "Confidence in accuracy. Low = user should verify."
+
+body:
+  max_words: 200
+  rule: "One claim per atom. If you have two claims, create two atoms."
