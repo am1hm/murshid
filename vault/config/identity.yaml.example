@@ -1,0 +1,9 @@
+# Copy this file to vault/config/identity.yaml and fill in your details.
+# Murshid reads this file to personalise the assistant prompt.
+# identity.yaml is gitignored — your personal info stays local.
+
+name: "Your Name"          # How the assistant should address/refer to you
+role: "Data & AI Engineer" # Your current job title or role
+goal: "Get into X program" # Your main long-term goal
+level: "advanced"          # beginner | intermediate | advanced
+language: "ar"             # ar (Arabic) | en (English) | mixed

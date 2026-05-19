@@ -6,3 +6,21 @@ __pycache__/
 node_modules/
 .DS_Store
 vault/.obsidian/workspace*
+
+# Personal data — never publish
+.webui/
+.webui_secret_key
+.claude/
+START_HERE.md
+CLAUDE.md
+
+# Personal vault content
+vault/identity/
+vault/memory/
+vault/projects/
+vault/atoms/
+vault/raw/
+vault/Clippings/
+vault/log.md
+vault/inbox/*
+!vault/inbox/.gitkeep
